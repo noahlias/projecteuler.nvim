@@ -5,6 +5,12 @@ A small Project Euler plugin for Neovim.
 It gives me a problem picker, a side-by-side problem view, and a stats page
 based on the Project Euler progress screen.
 
+
+![picker](assets/picker.png)
+
+![stats](assets/stats.png)
+
+
 ## Note
 
 This plugin is inspired by
