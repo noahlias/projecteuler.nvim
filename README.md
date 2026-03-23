@@ -150,3 +150,7 @@ nvim --headless -u ~/.local/share/nvim/lazy/projecteuler.nvim/tests/minimal_init
   -c "PlenaryBustedDirectory ~/.local/share/nvim/lazy/projecteuler.nvim/tests/plenary/projecteuler { minimal_init = '~/.local/share/nvim/lazy/projecteuler.nvim/tests/minimal_init.vim', sequential = true }" \
   -c qa
 ```
+
+## License
+
+[MIT](./LICENSE)
